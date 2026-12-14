@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 (Kích hoạt tuần đầu) hiện đạt 34,0% (4.080/12.000 người ghi xong biên bản ngày đầu), đang màu VÀNG (dưới ngưỡng xanh ≥ 40%).
+- Luật chạy đầu tiên: Luật 1 ⏹, vì L1 ở mức 34,0% (< 40%) suốt tháng đầu trên mẫu 12.000 đăng ký mới (vượt khung 2 tuần và cỡ mẫu ≥ 500/tuần), đồng thời Đợt 3 sau chiến dịch quảng cáo lớn tụt giữ chân W2 xuống 33% và W6 còn 13%.
+- Tôi sẽ KHÔNG: Không đổ thêm tiền quảng cáo kéo thêm đăng ký mới vào phễu đang thủng và không phát triển thêm tính năng phụ trước khi sửa xong luồng ghi biên bản đầu tiên.
